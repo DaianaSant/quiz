@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz: Ciclos Econômicos do Brasil</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="quiz-container">
+        <div id="start-screen" class="quiz-screen active">
+            <h1>🇧🇷 Quiz: Ciclos Econômicos do Brasil</h1>
+            <p>Teste seus conhecimentos sobre Pau-Brasil, Cana-de-Açúcar, Ouro, Drogas do Sertão e Café!</p>
+            <button id="start-quiz-btn" class="quiz-button primary">
+                Iniciar Quiz
+            </button>
+        </div>
+        <div id="quiz-screen" class="quiz-screen">
+            <h2 id="question-text"></h2>
+            <div id="options-container" class="options-container">
+              
+            </div>
+            <div id="feedback" style="margin: 20px 0; font-weight: bold;"></div>
+            <button id="next-question-btn" class="quiz-button secondary" disabled>Próxima Pergunta</button>
+            <button id="submit-quiz-btn" class="quiz-button primary" style="display: none;">Ver Resultado</button>
+        </div>
+
+        <div id="result-modal" class="modal">
+            <div class="modal-content">
+                <h2 id="result-title">Resultado Final</h2>
+                <div id="result-image-container">
+                    <img id="result-image" src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Flag_of_Brazil.svg/800px-Flag_of_Brazil.svg.png" alt="Bandeira do Brasil">
+                </div>
+                <p id="result-description"></p>
+                <button id="restart-quiz-btn" class="quiz-button primary">
+                    Jogar Novamente
+                </button>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
